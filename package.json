@@ -19,12 +19,12 @@
     "release": "turbo build && changeset publish"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "knip": "^6.26.0",
-    "lefthook": "^2.1.10",
-    "oxfmt": "^0.58.0",
-    "oxlint": "^1.73.0",
-    "turbo": "^2.10.4",
+    "@changesets/cli": "^3.1.0",
+    "knip": "^6.50.0",
+    "lefthook": "^2.2.4",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "turbo": "^2.11.13",
     "typescript": "7.0.2",
     "ultracite": "7.9.3"
   },
