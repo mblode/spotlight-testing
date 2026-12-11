@@ -24,12 +24,6 @@ jobs:
       - name: Install
         run: npm ci
 
-      # The release PR exists to consume changesets, so this check can never
-      # pass there.
-      - name: Changeset Status
-        if: github.event_name == 'pull_request' && github.head_ref != 'changeset-release/main'
-        run: npx changeset status --since origin/main
-
       - name: Lint
         run: npm run lint
 
@@ -41,6 +35,12 @@ jobs:
 
       - name: Build
         run: npm run build
+
+      # The release PR exists to consume changesets, so this check can never
+      # pass there.
+      - name: Changeset Status
+        if: github.event_name == 'pull_request' && github.head_ref != 'changeset-release/main'
+        run: npx changeset status --since origin/main
 
   macos-smoke:
     runs-on: macos-latest
